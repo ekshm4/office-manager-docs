@@ -1,5 +1,4 @@
 
-import Mermaid from 'react-mermaid2';
 
 export default function SDiagram() {
 
@@ -166,9 +165,6 @@ sequenceDiagram
 
         {/* Mermaid Diagram */}
         <h2 className="text-2xl font-semibold mb-4">Sequence Diagram</h2>
-        <div>
-          {diagram}
-        </div>
 
         {/* Key Architecture Components */}
         <h2 className="text-2xl font-semibold mb-4">Key Architecture Components</h2>
